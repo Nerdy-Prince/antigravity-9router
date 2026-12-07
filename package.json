@@ -1,0 +1,25 @@
+{
+  "name": "antigravity-9router",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Auto-detect a local 9Router (OpenAI-compatible gateway) and add its models to Google Antigravity, tidy and grouped, without breaking the built-in Google models.",
+  "type": "module",
+  "bin": {
+    "antigravity-9router": "bin/antigravity-9router.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "lint": "node --check bin/antigravity-9router.mjs"
+  },
+  "license": "MIT",
+  "keywords": [
+    "antigravity",
+    "9router",
+    "gateway",
+    "custom-models",
+    "openai-compatible"
+  ]
+}
