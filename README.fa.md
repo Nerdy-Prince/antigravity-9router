@@ -61,3 +61,21 @@ antigravity-9router restore --mode addon # فقط ورودی‌های custom_mod
 ## مجوز
 
 MIT.
+
+---
+
+<!-- np-star -->
+## ⭐ این پروژه را دوست داشتی؟
+
+اگر این پروژه برایت مفید بود، یک **⭐ استار** روی گیت‌هاب بده — همین یک کلیک کمک می‌کند
+پروژه بیشتر دیده شود و به بقیه‌ای که دنبالش هستند برسد. برایت هزینه‌ای ندارد، ولی برای من
+انگیزهٔ بزرگی است.
+
+- ⭐ **استار در گیت‌هاب:** [https://github.com/Nerdy-Prince/antigravity-9router](https://github.com/Nerdy-Prince/antigravity-9router)
+- 🐦 **دنبال کردن در X:** [@Nerdy_Prince1](https://x.com/Nerdy_Prince1)
+- 💻 **بقیهٔ پروژه‌های من:** [github.com/Nerdy-Prince](https://github.com/Nerdy-Prince)
+
+> [!NOTE]
+> استار زدن عمومی است، اما هیچ اطلاعات شخصی‌ای از تو نمایش نمی‌دهد؛ فقط اسم کاربری‌ات
+> کنار شمارندهٔ استارها دیده می‌شود.
+
