@@ -226,7 +226,10 @@ Modes:
            Google models (requires the antigravity-add-model addon + Cloud Code).
   gateway  route all inference to 9Router through /etc/antigravity/admin_settings.json
            (used automatically when the signed-in account cannot use Cloud Code).
-  auto     gateway if already installed or the account is GCP/pay-as-you-go, else addon.`);
+  auto     gateway if already installed or the account is GCP/pay-as-you-go, else addon.
+
+Made by Nerdy Prince — https://github.com/Nerdy-Prince · https://x.com/Nerdy_Prince1
+  more projects: https://github.com/Nerdy-Prince?tab=repositories`);
       return command === 'help' || command === '--help' || command === '-h' ? 0 : 1;
   }
 }
