@@ -1,6 +1,8 @@
-![Antigravity 9Router — Local model integration](.github/np/banner.png)
+# <img src=".github/np/logo.svg" width="44" height="44" align="absmiddle" alt=""> Antigravity 9Router
 
-# antigravity-9router
+Antigravity 9Router detects a local 9Router instance and adds its models to the model picker. The built-in Google models stay available.
+
+![Antigravity 9Router — Local model integration](.github/np/banner.png)
 
 **Point Google Antigravity at your local [9Router](https://github.com/snower/9router) — automatically and in a tidy, grouped list — without breaking the built-in Google models.**
 
