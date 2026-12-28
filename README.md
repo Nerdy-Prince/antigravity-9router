@@ -1,3 +1,5 @@
+![Antigravity 9Router — Local model integration](.github/np/banner.png)
+
 # antigravity-9router
 
 **Point Google Antigravity at your local [9Router](https://github.com/snower/9router) — automatically and in a tidy, grouped list — without breaking the built-in Google models.**
